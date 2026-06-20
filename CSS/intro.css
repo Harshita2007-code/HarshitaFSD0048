@@ -1,0 +1,39 @@
+#a1{
+    background-color: antiquewhite;
+    width: fit-content;
+    color: black;
+}
+#a2{
+    background-color: aqua;
+    color: blue;
+    width: fit-content;
+}
+#a3{
+    background-color: azure;
+    color: aquamarine;
+    width: fit-content;
+}
+#a4{
+    background-color: beige;
+    width: fit-content;
+    color: blueviolet;
+}
+#a5{
+    background-color: bisque;
+    height: max-content;
+    color: brown;
+    width: fit-content;
+}
+#a6{
+    background-color: blanchedalmond;
+    width: fit-content;
+    color: cadetblue;
+}
+.box{
+    border: 10px solid rgb(3, 6, 24);
+    padding: 50px;
+    margin: auto;
+    width: 500px;
+    height: 400px;
+    background-color: bisque;
+}
